@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gamepc.reiclam.com/sitemap.xml
