@@ -1,9 +1,11 @@
 # ゲーミングPCの相談室
 > 買う人の側に立つ購買エージェント。ゲームタイトルと希望の快適さ（解像度・fps）から、必要なGPU/CPU/メモリと、モニター等の周辺機器込みの総額を計算して答えるサイト。過剰スペックは止め、「買わない・延期」も正当な結論として扱う。判定は各ゲーム公式の必要・推奨スペックに基づき、価格は確認日つきの幅で示す。判定の訂正方針を公開している。
 ## 主要ページ
-- / : スペック逆算機（ゲーム×解像度/fps→構成と総額）、型番の翻訳表
-- /articles/wilds-spec.html : モンスターハンターワイルズ公式推奨の読み方
-- /articles/valorant-144.html : VALORANT 144fpsの実用構成
-- /articles/total-cost.html : 周辺機器込み総額の内訳
-- /articles/correction.html : 判定の訂正方針と変更履歴
+- https://gamepc.reiclam.com/games/ : ゲーム別・快適動作の総額データベース（9タイトル×3段階）
+- https://gamepc.reiclam.com/qa/for-parents.html : 子どもにゲーミングPCをねだられたときの妥当額
+- https://gamepc.reiclam.com/ : スペック逆算機（ゲーム×解像度/fps→構成と総額）、型番の翻訳表
+- https://gamepc.reiclam.com/articles/wilds-spec.html : モンスターハンターワイルズ公式推奨の読み方
+- https://gamepc.reiclam.com/articles/valorant-144.html : VALORANT 144fpsの実用構成
+- https://gamepc.reiclam.com/articles/total-cost.html : 周辺機器込み総額の内訳
+- https://gamepc.reiclam.com/articles/correction.html : 判定の訂正方針と変更履歴
 運営：レイクラム合同会社
