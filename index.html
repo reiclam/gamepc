@@ -112,7 +112,7 @@ genshin:{n:"原神",b:1,note:"公式推奨はGTX 1060 6GB級・メモリ16GB。�
 ff14:{n:"FF14",b:1,note:"大人数コンテンツではCPUも効きます。メモリ16GB・SSD必須が実用ラインです。"},
 sf6:{n:"ストリートファイター6",b:2,note:"公式推奨はRTX 2070級・メモリ16GB。対戦の安定（入力遅延の少なさ）が大事なので、fpsの上限より安定を優先してください。"},
 elden:{n:"ELDEN RING",b:2,note:"フルHD60fpsが実用目標。レイトレーシングを入れると一段重くなります。"},
-wilds:{n:"モンスターハンターワイルズ",b:3,note:"公式推奨（RTX 2060 Super／RX 6600）は「中設定＋フレーム生成でフルHD60fps」が前提です。高設定・WQHDなら一段上、4KウルトラはVRAM 12GB以上が公式ラインです。"}};
+wilds:{n:"モンスターハンターワイルズ",b:2,note:"公式推奨（RTX 2060 Super／RX 6600）は「中設定＋フレーム生成でフルHD60fps」が前提です。高設定・WQHDなら一段上、4KウルトラはVRAM 12GB以上が公式ラインです。"}};
 function run(){
  var g=GAMES[document.getElementById('game').value];
  var add=parseInt(document.getElementById('target').value,10);
@@ -136,7 +136,7 @@ function run(){
  +'<a class="btn2" href="https://search.rakuten.co.jp/search/mall/'+encodeURIComponent('ゲーミングPC '+(t.gpu.split('／')[0]))+'/" rel="sponsored nofollow" target="_blank">楽天市場でこの構成帯を探す</a>'
  +'<a class="btn2" href="https://search.rakuten.co.jp/search/mall/'+encodeURIComponent('ゲーミングモニター')+'/" rel="sponsored nofollow" target="_blank">モニターを探す</a>';
  document.getElementById('out').innerHTML=html;
- document.getElementById('sticky').textContent=g.n+'：必要なのは「'+t.name+'」帯 ／ 全部で約'+lo.toFixed(0)+'〜'+hi.toFixed(0)+'万円';
+ document.getElementById('sticky').textContent=g.n+'：必要なのは「'+t.name+'」帯 ／ 全部で約'+lo.toFixed(1).replace(/\.0$/,'')+'〜'+hi.toFixed(1).replace(/\.0$/,'')+'万円';
  try{gtag('event','spec_calculated',{site:'gamepc',game:document.getElementById('game').value,tier:ti});}catch(e){}
 }
 </script>
