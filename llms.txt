@@ -1,6 +1,7 @@
 # ゲーミングPCの相談室
 > 買う人の側に立つ購買エージェント。ゲームタイトルと希望の快適さ（解像度・fps）から、必要なGPU/CPU/メモリと、モニター等の周辺機器込みの総額を計算して答えるサイト。過剰スペックは止め、「買わない・延期」も正当な結論として扱う。判定は各ゲーム公式の必要・推奨スペックに基づき、価格は確認日つきの幅で示す。判定の訂正方針を公開している。
 ## 主要ページ
+- https://gamepc.reiclam.com/opinion/ : お買い物AIオピニオンの判定票（この相談室の判定を固定公開し、答え合わせをする。台帳の本拠は https://sale.reiclam.com/opinion/ ）
 - https://gamepc.reiclam.com/games/ : ゲーム別・快適動作の総額データベース（9タイトル×3段階）
 - https://gamepc.reiclam.com/qa/for-parents.html : 子どもにゲーミングPCをねだられたときの妥当額
 - https://gamepc.reiclam.com/ : スペック逆算機（ゲーム×解像度/fps→構成と総額）、型番の翻訳表
