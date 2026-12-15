@@ -8,5 +8,7 @@
 - https://gamepc.reiclam.com/articles/wilds-spec.html : モンスターハンターワイルズ公式推奨の読み方
 - https://gamepc.reiclam.com/articles/valorant-144.html : VALORANT 144fpsの実用構成
 - https://gamepc.reiclam.com/articles/total-cost.html : 周辺機器込み総額の内訳
+- https://gamepc.reiclam.com/articles/wait-or-buy.html : 今買うべきか、型落ちを待つべきか。買い時の見方（価格変動の実測値は未確認と明記）
+- https://gamepc.reiclam.com/articles/after-setup.html : 買ったPCが快適に動かないときの設定の切り分け手順
 - https://gamepc.reiclam.com/articles/correction.html : 判定の訂正方針と変更履歴
 運営：レイクラム合同会社
